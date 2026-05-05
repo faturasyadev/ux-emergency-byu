@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency UX - by.U</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hide-scroll::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scroll {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-200 flex justify-center antialiased text-gray-800">
+
+    <div class="w-full max-w-md bg-white min-h-screen relative shadow-2xl overflow-hidden flex flex-col">
+        
+        <div id="home-view" class="flex-1 overflow-y-auto pb-20">
+            <div class="bg-gradient-to-b from-cyan-400 to-cyan-500 rounded-b-[2rem] p-5 pt-8 text-white relative">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-cyan-500 text-xl overflow-hidden">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                        <div>
+                            <h1 class="font-bold text-sm leading-tight">Muhammad Ichsan Fathurrocman</h1>
+                            <p class="text-xs opacity-90">0851-7416-1734</p>
+                        </div>
+                    </div>
+                    <i class="fa-regular fa-bell text-xl"></i>
+                </div>
+
+                <div class="bg-slate-800 rounded-xl p-4 flex justify-between items-center shadow-lg">
+                    <div class="text-center px-2">
+                        <p class="text-xs text-gray-400 mb-1">Sisa Kuota</p>
+                        <p class="font-bold text-sm">31.25 GB <i class="fa-solid fa-chevron-right text-[10px]"></i></p>
+                    </div>
+                    <div class="w-px h-8 bg-gray-600"></div>
+                    <div class="text-center px-2">
+                        <p class="text-xs text-gray-400 mb-1">Sisa Pulsa</p>
+                        <p class="font-bold text-sm">Rp4.454 <i class="fa-solid fa-chevron-right text-[10px]"></i></p>
+                    </div>
+                    <div class="w-px h-8 bg-gray-600"></div>
+                    <div class="text-center px-2">
+                        <p class="text-xs text-gray-400 mb-1">Tukar uCoin</p>
+                        <p class="font-bold text-sm text-yellow-400"><i class="fa-solid fa-copyright"></i> 0 <i class="fa-solid fa-chevron-right text-[10px] text-white"></i></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mx-4 -mt-3 relative z-10">
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-4 flex items-center justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <i class="fa-solid fa-bolt text-yellow-500"></i>
+                            <span class="text-xs font-bold text-gray-500 tracking-wider">PAKET TERAKHIR</span>
+                        </div>
+                        <h2 class="font-bold text-md">kUotamasya Bintan</h2>
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="bg-cyan-100 text-cyan-700 text-xs font-bold px-2 py-1 rounded">12 GB</span>
+                            <span class="text-xs text-gray-500">30 Hari</span>
+                        </div>
+                        <p class="font-bold text-cyan-600 mt-2">Rp50.000</p>
+                    </div>
+                    <button onclick="goToPayment()" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-5 rounded-full shadow-md shadow-cyan-200 transition-all active:scale-95">
+                        Beli Lagi
+                    </button>
+                </div>
+            </div>
+
+            <div class="mt-6 px-4">
+                <h3 class="font-bold text-lg mb-3">Yang Terbaru dari by.U</h3>
+                <div class="w-full h-40 bg-gray-100 rounded-2xl overflow-hidden relative shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Promo" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/80 to-transparent p-4 flex flex-col justify-center">
+                        <span class="bg-white text-cyan-600 text-[10px] font-bold px-2 py-1 rounded w-max mb-2">PAKET KUOTAMASYA</span>
+                        <h4 class="text-white font-black text-2xl drop-shadow-md">12 GB</h4>
+                        <p class="text-white font-bold text-sm drop-shadow-md">Rp50.000 / 30 Hari</p>
+                    </div>
+                </div>
+                <div class="flex justify-center gap-2 mt-3">
+                    <div class="w-6 h-2 bg-cyan-500 rounded-full"></div>
+                    <div class="w-2 h-2 bg-gray-200 rounded-full"></div>
+                    <div class="w-2 h-2 bg-gray-200 rounded-full"></div>
+                    <div class="w-2 h-2 bg-gray-200 rounded-full"></div>
+                </div>
+            </div>
+
+            <div class="mt-6">
+                <h3 class="font-bold text-lg mb-3 px-4">Yang Promo di by.U</h3>
+                <div class="flex gap-2 px-4 overflow-x-auto hide-scroll pb-2">
+                    <button class="border border-cyan-500 text-cyan-500 font-bold text-sm px-4 py-1.5 rounded-full whitespace-nowrap flex items-center gap-1">
+                        <i class="fa-solid fa-location-dot"></i> Promo di sekitar Kamu
+                    </button>
+                    <button class="border border-gray-300 text-gray-500 font-bold text-sm px-4 py-1.5 rounded-full whitespace-nowrap">
+                        Kuotamasya
+                    </button>
+                    <button class="border border-gray-300 text-gray-500 font-bold text-sm px-4 py-1.5 rounded-full whitespace-nowrap">
+                        Super Kaget
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="bottom-nav" class="bg-white border-t border-gray-100 flex justify-between px-8 py-3 absolute bottom-0 w-full z-20">
+            <div class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-bag-shopping text-xl mb-1"></i>
+                <span class="text-[10px]">uPlan</span>
+            </div>
+            <div class="flex flex-col items-center text-cyan-500 border-t-2 border-cyan-500 -mt-3 pt-3 w-16">
+                <i class="fa-solid fa-heart text-xl mb-1"></i>
+                <span class="text-[10px] font-bold">Updates</span>
+            </div>
+            <div class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-ticket text-xl mb-1"></i>
+                <span class="text-[10px]">u-Tainment</span>
+            </div>
+        </div>
+
+        <div id="payment-view" class="hidden flex-col h-full bg-gray-50 absolute inset-0 z-30">
+            <div class="bg-white px-4 py-4 flex items-center justify-between shadow-sm sticky top-0 z-10">
+                <button onclick="goHome()" class="text-xl text-gray-600 p-2"><i class="fa-solid fa-arrow-left"></i></button>
+                <h1 class="font-bold text-lg">Checkout & Bayar</h1>
+                <div class="w-8"></div> </div>
+
+            <div class="flex-1 overflow-y-auto pb-28">
+                <div class="bg-white p-4 mt-2">
+                    <p class="text-xs text-gray-500 font-bold mb-3">ITEM YANG KAMU BELI</p>
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h2 class="font-bold text-md">kUotamasya Bintan 12 GB</h2>
+                            <p class="text-sm text-gray-500">12 GB • 30 hari</p>
+                        </div>
+                        <p class="font-bold">Rp50.000</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 mt-2">
+                    <h3 class="font-bold text-lg mb-4">Metode Pembayaran</h3>
+                    
+                    <p class="font-bold text-sm mb-2 mt-4 text-gray-800">Scan Instan</p>
+                    <div class="space-y-3">
+                        <label class="pay-method flex items-center justify-between border border-cyan-500 bg-cyan-50 p-4 rounded-xl cursor-pointer transition-all">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-6 bg-white border border-gray-200 rounded flex justify-center items-center font-black text-red-600 italic text-xs">
+                                    QRIS
+                                </div>
+                                <span class="font-bold text-sm">QRIS (Semua Bank & E-Wallet)</span>
+                            </div>
+                            <input type="radio" name="payment" value="qris" class="w-5 h-5 text-cyan-500" checked onclick="selectMethod(this.parentElement)">
+                        </label>
+                    </div>
+
+                    <p class="font-bold text-sm mb-2 mt-5 text-gray-800">Rekomendasi</p>
+                    <label class="flex items-center justify-between border border-gray-200 bg-gray-100 p-4 rounded-xl opacity-70">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex justify-center items-center text-blue-500">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                            </div>
+                            <div>
+                                <span class="font-bold text-sm">Pulsa Rp4.454</span>
+                                <p class="text-xs text-red-500">Saldo tidak mencukupi</p>
+                            </div>
+                        </div>
+                        <input type="radio" name="payment" disabled class="w-5 h-5">
+                    </label>
+
+                    <p class="font-bold text-sm mb-2 mt-5 text-gray-800">E-Wallet</p>
+                    <div class="space-y-3">
+                        <label class="pay-method flex items-center justify-between border border-gray-200 p-4 rounded-xl cursor-pointer transition-all">
+                            <div class="flex items-center gap-4">
+                                <div class="w-8 h-8 flex justify-center items-center text-blue-500 font-black text-xl">
+                                    <i class="fa-solid fa-wallet"></i>
+                                </div>
+                                <span class="font-bold text-sm">Gopay</span>
+                            </div>
+                            <input type="radio" name="payment" value="gopay" class="w-5 h-5" onclick="selectMethod(this.parentElement)">
+                        </label>
+
+                        <label class="pay-method flex items-center justify-between border border-gray-200 p-4 rounded-xl cursor-pointer transition-all">
+                            <div class="flex items-center gap-4">
+                                <div class="w-8 h-8 flex justify-center items-center text-blue-500 font-black text-xl">
+                                    <i class="fa-solid fa-wallet"></i>
+                                </div>
+                                <span class="font-bold text-sm">Dana</span>
+                            </div>
+                            <span class="text-cyan-500 text-xs font-bold">Aktivasi</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border-t border-gray-200 p-4 absolute bottom-0 w-full flex justify-between items-center shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-40">
+                <div>
+                    <p class="text-xs text-gray-500">Total Pembayaran</p>
+                    <div class="flex items-center gap-1">
+                        <p class="font-black text-xl">Rp50.000</p>
+                        <i class="fa-solid fa-chevron-up text-xs"></i>
+                    </div>
+                </div>
+                <button class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-10 rounded-full shadow-md transition-all active:scale-95">
+                    Bayar
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Navigasi ke halaman pembayaran
+        function goToPayment() {
+            document.getElementById('home-view').classList.add('hidden');
+            document.getElementById('bottom-nav').classList.add('hidden');
+            document.getElementById('payment-view').classList.remove('hidden');
+            document.getElementById('payment-view').classList.add('flex');
+        }
+
+        // Kembali ke halaman utama
+        function goHome() {
+            document.getElementById('payment-view').classList.add('hidden');
+            document.getElementById('payment-view').classList.remove('flex');
+            document.getElementById('home-view').classList.remove('hidden');
+            document.getElementById('bottom-nav').classList.remove('hidden');
+        }
+
+        // Efek seleksi metode pembayaran
+        function selectMethod(selectedElement) {
+            // Reset semua label e-wallet dan qris
+            document.querySelectorAll('.pay-method').forEach(el => {
+                el.classList.remove('border-cyan-500', 'bg-cyan-50');
+                el.classList.add('border-gray-200');
+            });
+            // Tambahkan styling aktif ke elemen yang diklik
+            selectedElement.classList.remove('border-gray-200');
+            selectedElement.classList.add('border-cyan-500', 'bg-cyan-50');
+        }
+    </script>
+</body>
+</html>
